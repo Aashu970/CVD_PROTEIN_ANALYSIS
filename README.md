@@ -1,93 +1,232 @@
-# 🧬 Docking Analysis: Phosphorylcholine (PC) with Human OLR1
+# Integrated Structural Analysis of OLR1 in Cardiovascular Disease
 
-## Research Aim
-To study the docking interaction between PC and OLR1, providing insights into cardiovascular disease (CVD) mechanisms.
+## Overview
 
-## Background
-Phosphorylcholine (PC) is a small molecule composed of a negatively charged phosphate bonded to a positively charged choline group.  
-- Found in both prokaryotes and eukaryotes.  
-- Plays a role in bacterial cell walls (e.g., *Streptococcus pneumoniae*, *Haemophilus influenzae*).  
-- Used in biomaterials (drug‑eluting stents, contact lenses) due to its biocompatibility.  
-- Molecular weight: 183.14 g/mol  
-- Formula: C5H14NO4P  
+This project investigates the molecular mechanisms underlying cardiovascular disease (CVD) through structural and computational analysis of the Oxidized Low-Density Lipoprotein Receptor 1 (OLR1). The study combines biological interpretation, structural bioinformatics, and molecular docking to explore the interaction between OLR1 and Phosphorylcholine (PC), a biologically relevant phospholipid component associated with inflammation and vascular pathology.
 
-## OLR1 Gene
-The OLR1 gene encodes a receptor for oxidized low‑density lipoprotein (oxLDL).  
-- Belongs to the C‑type lectin superfamily.  
-- Regulated through cyclic AMP signaling.  
-- Functions: binds, internalizes, and degrades oxLDL.  
-- Biological roles: scavenger receptor activity, regulation of Fas‑induced apoptosis.  
-- Clinical relevance: mutations linked to atherosclerosis, myocardial infarction risk, and potentially Alzheimer’s disease.
+---
 
-## 🔍 Problem Statement
-Exploring the binding interaction between **Phosphorylcholine (PC)** and the **human OLR1 receptor (oxidized low-density lipoprotein receptor 1)**, a key player in cardiovascular disease (CVD).
+## Research Objective
 
-## 🌍 Importance
-OLR1 is linked to atherosclerosis, myocardial infarction, and Alzheimer’s disease risk. Understanding PC–OLR1 binding may reveal molecular mechanisms of vascular inflammation and lipid metabolism, offering potential therapeutic insights.
+To characterize the molecular interaction between Phosphorylcholine (PC) and the human OLR1 receptor and evaluate its potential role in cardiovascular disease pathogenesis.
 
-## 📊 Data Used
-- **Ligand**: Phosphorylcholine (PubChem CID: 135437)  
-- **Protein**: OLR1 receptor (PDB ID: 1YPQ)  
-- **Active site**: Docking focused around residue **PHE158**
+---
 
-## ⚙️ Methodology
-1. **Protein & Ligand Preparation**  
-   - Removed water molecules  
-   - Added polar hydrogens  
-   - Applied Kollman charges  
-   - Saved in PDBQT format  
+## Biological Background
 
-2. **Docking Setup**  
-   - Grid box spacing: 0.375 Å  
-   - Dimensions: 58 × 56 × 56 (X, Y, Z)  
-   - Center coordinates: (11.434, 3.915, 19.020)  
-   - Energy range: 4  
-   - Exhaustiveness: 8  
+### OLR1 Gene
 
-3. **Docking Execution**  
-   - AutoDock Vina with config file specifying protein, ligand, and grid parameters  
+The OLR1 gene encodes the Oxidized Low-Density Lipoprotein Receptor 1 (LOX-1), a member of the C-type lectin superfamily involved in:
 
-# 📈 Docking Results: PC with OLR1
+- Binding and internalization of oxidized LDL (oxLDL)
+- Regulation of vascular inflammation
+- Endothelial dysfunction
+- Atherosclerosis progression
+- Cardiovascular disease susceptibility
 
-## Grid Box Parameters
-- Spacing: 0.375 Å  
-- Dimensions: 58 × 56 × 56 (X, Y, Z)  
-- Center coordinates: (11.434, 3.915, 19.020)  
-- Energy range: 4  
-- Exhaustiveness: 8  
+Mutations and dysregulation of OLR1 have been associated with:
 
-## Binding Affinities
-The docking predicted multiple binding modes. The best mode had the strongest affinity.
+- Atherosclerosis
+- Coronary artery disease
+- Myocardial infarction
+- Neurodegenerative disorders including Alzheimer's disease
 
-| Mode | Affinity (kcal/mol) | RMSD l.b. | RMSD u.b. |
-|------|---------------------|-----------|-----------|
-| 1    | -4.2               | 0.000     | 0.000     |
-| 2    | -3.9               | 1.196     | 2.294     |
-| 3    | -3.8               | 3.485     | 5.006     |
-| 4    | -3.5               | 45.353    | 46.289    |
-| 5    | -3.5               | 1.725     | 2.540     |
+### Phosphorylcholine (PC)
 
-## Key Observations
-- Best binding affinity: **-4.2 kcal/mol**.  
-- RMSD values confirm stable binding (<2 Å for best mode).  
-- Multiple alternative poses with slightly weaker affinities (-3.9 to -3.5 kcal/mol).  
+Phosphorylcholine is a biologically important molecule that:
 
-## Interpretation
-The docking suggests that PC can bind to OLR1 with moderate affinity, potentially influencing receptor activity and oxLDL uptake.
+- Exists in both prokaryotic and eukaryotic systems
+- Contributes to membrane structure and signaling
+- Plays roles in host-pathogen interactions
+- Is widely used in biomaterial engineering due to its biocompatibility
 
-# 🧬 Discussion: Biological Implications of PC–OLR1 Docking
+**Molecular Formula:** C₅H₁₄NO₄P  
+**Molecular Weight:** 183.14 g/mol  
+**PubChem CID:** 135437
 
-## Structural Insights
-- Removal of water molecules improved electrostatic accuracy.  
-- Addition of polar hydrogens and Kollman charges ensured reliable binding affinity predictions.  
-- Docking centered around residue PHE158, a key active site in OLR1.
+---
 
-## Biological Meaning
-- PC binding to OLR1 may modulate receptor activity.  
-- Since OLR1 regulates oxLDL uptake, this interaction could influence lipid metabolism and vascular inflammation.  
-- Supports the hypothesis that PC contributes to **atherosclerosis progression** and **cardiovascular disease risk modulation**.
+## Research Question
+
+Can Phosphorylcholine interact with the OLR1 receptor in a manner that may influence receptor-mediated lipid uptake and vascular inflammatory processes?
+
+---
+
+## Workflow
+
+```text
+Literature Review
+        ↓
+Target Protein Selection (OLR1)
+        ↓
+Protein Structure Preparation
+        ↓
+Ligand Preparation
+        ↓
+Grid Box Optimization
+        ↓
+Molecular Docking (AutoDock Vina)
+        ↓
+Binding Affinity Evaluation
+        ↓
+Structural Interpretation
+        ↓
+Biological Significance Assessment
+```
+
+---
+
+## Dataset and Resources
+
+### Protein
+
+| Parameter | Value |
+|------------|---------|
+| Protein | OLR1 |
+| PDB ID | 1YPQ |
+| Target Residue | PHE158 |
+| Source | Protein Data Bank |
+
+### Ligand
+
+| Parameter | Value |
+|------------|---------|
+| Compound | Phosphorylcholine |
+| PubChem CID | 135437 |
+| Formula | C5H14NO4P |
+| Molecular Weight | 183.14 g/mol |
+
+---
+
+## Methodology
+
+### Protein Preparation
+
+- Removed crystallographic water molecules
+- Added polar hydrogens
+- Assigned Kollman charges
+- Converted structure into PDBQT format
+
+### Ligand Preparation
+
+- Retrieved ligand structure from PubChem
+- Geometry optimization
+- PDBQT conversion
+
+### Docking Configuration
+
+| Parameter | Value |
+|------------|---------|
+| Grid Spacing | 0.375 Å |
+| Grid Dimensions | 58 × 56 × 56 |
+| Center X | 11.434 |
+| Center Y | 3.915 |
+| Center Z | 19.020 |
+| Energy Range | 4 |
+| Exhaustiveness | 8 |
+
+### Docking Tool
+
+- AutoDock Vina
+
+---
+
+## Results
+
+### Predicted Binding Modes
+
+| Mode | Affinity (kcal/mol) | RMSD L.B. | RMSD U.B. |
+|--------|--------|--------|--------|
+| 1 | -4.2 | 0.000 | 0.000 |
+| 2 | -3.9 | 1.196 | 2.294 |
+| 3 | -3.8 | 3.485 | 5.006 |
+| 4 | -3.5 | 45.353 | 46.289 |
+| 5 | -3.5 | 1.725 | 2.540 |
+
+### Key Findings
+
+- Best predicted binding affinity: **-4.2 kcal/mol**
+- Lowest-energy binding pose demonstrated stable interaction geometry
+- Multiple alternative conformations were identified
+- RMSD values indicate consistent binding orientations among top-ranked poses
+
+---
+
+## Biological Interpretation
+
+The docking results suggest that Phosphorylcholine can interact with OLR1 with moderate affinity.
+
+Potential biological implications include:
+
+- Modulation of OLR1 receptor activity
+- Influence on oxidized LDL uptake
+- Alteration of vascular inflammatory responses
+- Contribution to atherosclerotic progression
+
+These findings support the hypothesis that lipid-associated molecules such as PC may participate in receptor-mediated mechanisms relevant to cardiovascular disease.
+
+---
+
+## Software and Tools
+
+- AutoDock Vina
+- PyMOL
+- UCSF Chimera
+- Open Babel
+- Protein Data Bank (PDB)
+- PubChem
+
+---
+
+## Skills Demonstrated
+
+- Computational Biology
+- Structural Bioinformatics
+- Molecular Docking
+- Protein-Ligand Interaction Analysis
+- Biomedical Data Interpretation
+- Cardiovascular Disease Research
+- Scientific Visualization
+- Reproducible Research Workflows
+
+---
+
+## Repository Structure
+
+```text
+CVD_PROTEIN_ANALYSIS/
+│
+├── Protein_Structures/
+├── Ligand_Files/
+├── Docking_Config/
+├── Docking_Results/
+├── Figures/
+├── Analysis/
+└── README.md
+```
+
+---
 
 ## Future Directions
-- Experimental validation of PC–OLR1 binding through wet‑lab assays.  
-- Investigation of binding effects on downstream signaling pathways.  
-- Potential exploration of PC analogs as therapeutic modulators of OLR1.
+
+- Molecular dynamics simulations of the PC–OLR1 complex
+- Free-energy calculations for improved affinity estimation
+- Comparative docking with alternative ligands
+- Investigation of downstream signaling implications
+- Experimental validation through biochemical binding assays
+
+---
+
+## Author
+
+**Muskan Ray**
+
+Bioinformatics | Computational Biology | Machine Learning | Structural Bioinformatics
+
+GitHub: https://github.com/Aashu970
+
+---
+
+## Disclaimer
+
+This project was conducted for research and educational purposes to explore computational approaches for studying biomolecular interactions relevant to cardiovascular disease.
