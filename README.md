@@ -216,17 +216,3 @@ CVD_PROTEIN_ANALYSIS/
 - Experimental validation through biochemical binding assays
 
 ---
-
-## Author
-
-**Muskan Ray**
-
-Bioinformatics | Computational Biology | Machine Learning | Structural Bioinformatics
-
-GitHub: https://github.com/Aashu970
-
----
-
-## Disclaimer
-
-This project was conducted for research and educational purposes to explore computational approaches for studying biomolecular interactions relevant to cardiovascular disease.
